@@ -1,0 +1,2 @@
+import {FiBookOpen} from 'react-icons/fi';import useReveal from '../../hooks/useReveal';import styles from './Education.module.css';
+export default function Education(){const ref=useReveal();return <section id="educacion" className="section" ref={ref}><div className="container"><div className={styles.wrap} data-reveal><FiBookOpen/><div><p className="eyebrow">05 / Educación</p><h2>Ingeniería en Sistemas<br/>Computacionales</h2><p>Universidad <span>·</span> En curso</p></div><span className={styles.year}>20<br/>26</span></div></div></section>}

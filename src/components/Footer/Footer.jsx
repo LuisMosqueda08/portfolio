@@ -1,0 +1,2 @@
+import {FiArrowUp} from 'react-icons/fi';import styles from './Footer.module.css';
+export default function Footer(){return <footer className={styles.footer}><div className="container"><div className={styles.mark}>L<span>•</span>E</div><div className={styles.bottom}><p>© 2026 Luis Eduardo Aguilar Mosqueda</p><p>Built with React &amp; intención.</p><a href="#inicio">Volver arriba <FiArrowUp/></a></div></div></footer>}
